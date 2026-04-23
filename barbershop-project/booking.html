@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Запись | AXE</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">
+                <h1>AXE</h1>
+                <span>BARBERSHOP</span>
+            </a>
+            <nav class="nav">
+                <a href="index.html">Главная</a>
+                <a href="barbers.html">Барберы</a>
+                <a href="services.html">Услуги</a>
+                <a href="shop.html">Магазин</a>
+                <a href="booking.html">Запись</a>
+                <a href="reviews.html">Отзывы</a>
+                <a href="about.html">О нас</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section__title">Онлайн-запись</h2>
+            <div class="booking-form glass-card">
+                <form id="bookingForm">
+                    <div class="form-group">
+                        <label for="clientName">Ваше имя</label>
+                        <input type="text" id="clientName" placeholder="Введите имя" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="clientPhone">Телефон</label>
+                        <input type="tel" id="clientPhone" placeholder="+7 (___) ___-__-__" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="barberSelect">Выберите барбера</label>
+                        <select id="barberSelect" required>
+                            <option value="">-- Выберите мастера --</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="serviceSelect">Выберите услугу</label>
+                        <select id="serviceSelect" required>
+                            <option value="">-- Выберите услугу --</option>
+                            <option value="Мужская стрижка" data-price="5000">Мужская стрижка — 5000 ₸</option>
+                            <option value="Стрижка бороды" data-price="3000">Стрижка бороды — 3000 ₸</option>
+                            <option value="Комплекс" data-price="7000">Комплекс (стрижка + борода) — 7000 ₸</option>
+                            <option value="Королевское бритьё" data-price="4000">Королевское бритьё — 4000 ₸</option>
+                            <option value="Детская стрижка" data-price="3000">Детская стрижка — 3000 ₸</option>
+                            <option value="Укладка" data-price="2000">Укладка — 2000 ₸</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="bookingDate">Дата</label>
+                        <input type="date" id="bookingDate" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="bookingTime">Время</label>
+                        <input type="time" id="bookingTime" required>
+                    </div>
+                    <div class="form-group form-group--checkbox">
+                        <input type="checkbox" id="homeVisit">
+                        <label for="homeVisit">Выезд мастера на дом (+30% к стоимости)</label>
+                    </div>
+                    <div class="form-group" id="addressGroup" style="display: none;">
+                        <label for="clientAddress">Адрес</label>
+                        <input type="text" id="clientAddress" placeholder="Улица, дом, квартира">
+                    </div>
+                    <div class="form-group form-group--checkbox">
+                        <input type="checkbox" id="addCartToBooking">
+                        <label for="addCartToBooking">Добавить товары из корзины к заказу</label>
+                    </div>
+                    <div class="form-group">
+                        <label>Итоговая стоимость:</label>
+                        <p class="booking-total" id="totalPrice">0 ₸</p>
+                    </div>
+                    <button type="submit" class="btn btn--primary">Записаться</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p><a href="admin.html" style="color: inherit; text-decoration: none;" title="Админ-панель">©</a> 2026 AXE Barbershop. Острый стиль с 2020 года.</p>
+        </div>
+    </footer>
+
+    <script src="js/storage.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/booking.js"></script>
+</body>
+</html>

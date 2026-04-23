@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Отзывы | AXE</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">
+                <h1>AXE</h1>
+                <span>BARBERSHOP</span>
+            </a>
+            <nav class="nav">
+                <a href="index.html">Главная</a>
+                <a href="barbers.html">Барберы</a>
+                <a href="services.html">Услуги</a>
+                <a href="shop.html">Магазин</a>
+                <a href="booking.html">Запись</a>
+                <a href="reviews.html">Отзывы</a>
+                <a href="about.html">О нас</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section__title">Отзывы клиентов</h2>
+            <div class="reviews-grid" id="reviewsGrid"></div>
+        </div>
+    </section>
+
+    <section class="section section--dark">
+        <div class="container">
+            <h2 class="section__title">Оставить отзыв</h2>
+            <div class="review-form glass-card">
+                <form id="reviewForm">
+                    <div class="form-group">
+                        <label for="reviewName">Ваше имя</label>
+                        <input type="text" id="reviewName" placeholder="Введите имя" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="reviewBarber">Выберите мастера</label>
+                        <select id="reviewBarber" required>
+                            <option value="">-- Выберите мастера --</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="reviewRating">Оценка</label>
+                        <select id="reviewRating" required>
+                            <option value="5">★★★★★ (Отлично)</option>
+                            <option value="4">★★★★☆ (Хорошо)</option>
+                            <option value="3">★★★☆☆ (Нормально)</option>
+                            <option value="2">★★☆☆☆ (Плохо)</option>
+                            <option value="1">★☆☆☆☆ (Ужасно)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="reviewText">Ваш отзыв</label>
+                        <textarea id="reviewText" placeholder="Напишите, что понравилось..." rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary">Отправить отзыв</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p><a href="admin.html" style="color: inherit; text-decoration: none;" title="Админ-панель">©</a> 2026 AXE Barbershop. Острый стиль с 2020 года.</p>
+        </div>
+    </footer>
+
+    <script src="js/storage.js"></script>
+    <script src="js/reviews.js"></script>
+</body>
+</html>

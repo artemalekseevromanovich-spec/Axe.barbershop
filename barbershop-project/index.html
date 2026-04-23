@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AXE Barbershop</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">
+                <h1>AXE</h1>
+                <span>BARBERSHOP</span>
+            </a>
+            <nav class="nav">
+                <a href="index.html">Главная</a>
+                <a href="barbers.html">Барберы</a>
+                <a href="services.html">Услуги</a>
+                <a href="shop.html">Магазин</a>
+                <a href="booking.html">Запись</a>
+                <a href="reviews.html">Отзывы</a>
+                <a href="about.html">О нас</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero__overlay"></div>
+        <div class="container hero__content">
+            <h2 class="hero__title">AXE</h2>
+            <p class="hero__subtitle">Острый стиль. Безупречное качество.</p>
+            <a href="booking.html" class="btn btn--primary">Записаться</a>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section__title">Почему выбирают AXE</h2>
+            <div class="features">
+                <div class="feature-card glass-card">
+                    <div class="feature-card__icon">★</div>
+                    <h3>Топ-мастера</h3>
+                    <p>Барберы с опытом от 3 до 18 лет и рейтингом 4.5+</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-card__icon">♦</div>
+                    <h3>Премиум-косметика</h3>
+                    <p>Только профессиональные средства мировых брендов</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-card__icon">⌂</div>
+                    <h3>Выезд на дом</h3>
+                    <p>Мастер приедет к вам в удобное время</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-card__icon">♪</div>
+                    <h3>Атмосфера</h3>
+                    <p>Брутальный интерьер, музыка, напитки</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section--dark">
+        <div class="container">
+            <h2 class="section__title">Наши звёзды</h2>
+            <div class="top-barbers" id="topBarbers"></div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section__title">Мы в Instagram</h2>
+            <div class="instagram-block glass-card">
+                <a href="https://www.instagram.com/axe.barbershop/" target="_blank" class="instagram-link">
+                    <span class="instagram-link__icon">📷</span>
+                    <span>@axe.barbershop</span>
+                </a>
+                <p>Подписывайся, там атмосфера</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section--dark">
+        <div class="container">
+            <h2 class="section__title">Где мы находимся</h2>
+            <div class="map-container glass-card">
+                <iframe src="https://yandex.ru/map-widget/v1/?ll=76.945465%2C43.238293&z=16&pt=76.945465,43.238293,pm2rdl" width="100%" height="400" frameborder="0"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+    <div class="container">
+        <h2 class="section__title">Атмосфера AXE</h2>
+        <div class="gallery">
+            <div class="gallery__item glass-card">
+                <img src="https://i.pinimg.com/1200x/5d/8b/e6/5d8be68ab06b0e32b361f292fe22a7a1.jpg" alt="Интерьер барбершопа">
+            </div>
+            <div class="gallery__item glass-card">
+                <img src="https://i.pinimg.com/1200x/55/f9/a2/55f9a20da93cc1d2c4536e528ac8ddf8.jpg" alt="Интерьер барбершопа">
+            </div>
+            <div class="gallery__item glass-card">
+                <img src="https://i.pinimg.com/736x/46/a1/a7/46a1a7271cf3b191b68efc0322984438.jpg" alt="Интерьер барбершопа">
+            </div>
+            <div class="gallery__item glass-card">
+                <img src="https://i.pinimg.com/736x/cf/58/3f/cf583f9bec6aee0889e4d4a278dffc4c.jpg" alt="Интерьер барбершопа">
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section class="section section--dark">
+        <div class="container">
+            <h2 class="section__title">Популярные товары</h2>
+            <div class="products-preview" id="productsPreview"></div>
+            <div class="section__footer">
+                <a href="shop.html" class="btn btn--secondary">Перейти в магазин</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p><a href="admin.html" style="color: inherit; text-decoration: none;" title="Админ-панель">©</a> 2026 AXE Barbershop. Острый стиль с 2020 года.</p>
+        </div>
+    </footer>
+
+    <script src="js/storage.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
